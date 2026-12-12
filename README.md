@@ -18,6 +18,7 @@ The job market is tough. Learning in public keeps me consistent and shows exactl
 | 6 | Protect Sheet, data validation, FILTER, NOT, SUBSTITUTE, Excel Tables and structured references | [day-06-protection-validation-tables](./day-06-protection-validation-tables) |
 | 7 | Pivot tables: four areas, Value Field Settings, grouping, Show Values As, calculated fields, measures, slicers | [day-07-pivot-tables](./day-07-pivot-tables) |
 | 8 | Add-ins, named cells, Goal Seek, Scenario Manager, Data Tables, Solver, Forecast Sheet, Analysis ToolPak, Power Query | [day-08-addins-what-if-analysis](./day-08-addins-what-if-analysis) |
+| 9 | Power Query: ETL, the Editor, EDA, transformations, Append vs Merge, From Folder, From Web, M language | [day-09-power-query](./day-09-power-query) |
 
 ## Repo structure
 
